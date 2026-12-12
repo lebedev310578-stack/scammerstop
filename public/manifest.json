@@ -1,0 +1,17 @@
+{
+  "name": "ScammerStop — НИИ Добрых Дел",
+  "short_name": "ScammerStop",
+  "description": "Прежде чем поверить — проверим. Народный информационный проект по распознаванию и предупреждению мошенничества.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B132B",
+  "theme_color": "#0B132B",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
